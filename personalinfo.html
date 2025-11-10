@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人资料</title>
+    <link rel="stylesheet" href="./css/nav.css">
+    <link rel="stylesheet" href="./css/personalinfo.css">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="width-limit">
+            <!-- 左上方 Logo -->
+            <a class="logo" href="./index.html"></a>
+
+            <!-- 右上角 -->
+            <!-- 登录显示写文章 -->
+            <a class="write-btn" href="">
+                写文章
+            </a>
+            <!-- 如果用户登录，显示下拉菜单 -->
+            <div class="user">
+                <div class="dropdown">
+                    <a class="avatar" href=""></a>
+                </div>
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="">
+                            <span>我的主页</span>
+                        </a>
+                    </li>
+                    <li>
+                        <!-- TODO bookmarks_path -->
+                        <a href="">
+                            <span>收藏的文章</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>喜欢的文章</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>已购内容</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>我的钱包</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./baseinfo.html">
+                            <span>设置</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>帮助与反馈</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a rel="nofollow" data-method="delete" href="/sign_out">
+                            <span>退出</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <!-- 如果用户还未登陆，显示登录/注册框 -->
+            <div class="login"><a href="./login.html">登录/注册</a></div>
+
+            <div class="container">
+                <div class="collapse" id="menu">
+                    <ul class="navbar-nav">
+                        <li class="tab">
+                            <a href="">
+                                <span class="menu-text">发现</span>
+                            </a>
+                        </li>
+                        <li class="tab">
+                            <a href="">
+                                <span class="menu-text">IT技术</span>
+                            </a>
+                        </li>
+                        <li class="tab">
+                            <a href="">
+                                <span class="menu-text">关注</span>
+                            </a>
+                        </li>
+                        <li class="tab">
+                            <a class="notification-btn" href="">
+                                <span class="menu-text">消息</span>
+                            </a>
+                        </li>
+                        <li class="search">
+                            <input type="text" name="q" id="q" value="" autocomplete="off" placeholder="搜索"
+                                class="search-input" />
+                            <a class="search-btn" href=""></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 基础设置 -->
+    <div class="main">
+        <div class="aside">
+            <ul>
+                <li><a href="./baseinfo.html">
+                        <div class="ulicon1"></div>基础设置
+                    </a></li>
+                <li class="active"><a href="./personalinfo.html">
+                        <div class="ulicon2"></div>个人资料
+                    </a></li>
+            </ul>
+        </div>
+        <div class="main-info">
+            <table>
+                <tbody class="base">
+                    <tr>
+                        <td class="top-line setting-title setting-verticle">
+                            性别
+                        </td>
+                        <td class="top-line">
+                            <input type="radio" value="1" name="sex"> <span>男</span>
+                            <input type="radio" value="2" name="sex"> <span>女</span>
+                            <input type="radio" value="3" name="sex"> <span>保密</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="setting-title pull-left">个人简介</td>
+                        <td>
+                            <form><textarea placeholder="填写你的个人简介"></textarea></form>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="setting-title pull-left setting-input">个人网站</td>
+                        <td>
+                            <form>
+                                <input type="text" name="website" placeholder="http://你的网址">
+                                <p class="pull-right">填写后会在个人主页显示图标</p>
+                            </form>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="setting-title">微信二维码</td>
+
+                        <td class="weixin-qrcode">
+                            <img src="./img/usericon.png" alt="" class="wechatQR" id="wechatQR">
+                            <input type="file" class="hide" id="hide"> <a class="btn btn-hollow" id="change">
+                                更换图片
+                            </a>
+                            <p class="pull-right">上传后会在个人主页显示图标</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="setting-title setting-input pull-left">社交帐号</td>
+                        <td class="social-bind">
+                            <p>你可以通过绑定的社交帐号登录简书。出于安全因素, 你最初用来创建账户的社交帐号不能移除。</p>
+                            <p>如果帐号被占用，你可以在<a href="">简书帐号绑定解绑相关问题汇总</a>中获得相关帮助。</p>
+                            <ul class="social-bind-list">
+                                <li>
+                                    <div>
+                                        <input type="text" placeholder="请输入微博ID">
+                                        <img src="./img/weibo.png" alt="" class="socialicon">
+                                    </div>
+                                </li>
+                                <li>
+                                    <div>
+                                        <input type="text" placeholder="请输入微信号">
+                                        <img src="./img/weixin.png" alt="" class="socialicon">
+                                    </div>
+                                </li>
+                                <li>
+                                    <div>
+                                        <input type="text" placeholder="请输入QQ账号">
+                                        <img src="./img/QQ.png" alt="" class="socialicon">
+                                    </div>
+                                </li>
+                            </ul>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+
+            <input type="submit" class="btn btn-success setting-save" value="保存">
+
+        </div>
+    </div>
+
+
+    <script src="./js/wechatQR.js"></script>
+</body>
+
+</html>

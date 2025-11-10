@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的主页</title>
+    <link rel="stylesheet" href="./css/nav.css">
+    <link rel="stylesheet" href="./css/mypage.css">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="width-limit">
+            <!-- 左上方 Logo -->
+            <a class="logo" href="./index.html"></a>
+
+            <!-- 右上角 -->
+            <!-- 登录显示写文章 -->
+            <a class="write-btn" href="">
+                写文章
+            </a>
+            <!-- 如果用户登录，显示下拉菜单 -->
+            <div class="user">
+                <div class="dropdown">
+                    <a class="avatar" href=""></a>
+                </div>
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="">
+                            <span>我的主页</span>
+                        </a>
+                    </li>
+                    <li>
+                        <!-- TODO bookmarks_path -->
+                        <a href="">
+                            <span>收藏的文章</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>喜欢的文章</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>已购内容</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>我的钱包</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./baseinfo.html">
+                            <span>设置</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>帮助与反馈</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a rel="nofollow" data-method="delete" href="/sign_out">
+                            <span>退出</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <!-- 如果用户还未登陆，显示登录/注册框 -->
+            <div class="login"><a href="./login.html">登录/注册</a></div>
+            <div class="container">
+
+                <div class="collapse" id="menu">
+                    <ul class="navbar-nav">
+                        <li class="tab">
+                            <a href="">
+                                <span class="menu-text">发现</span>
+                            </a>
+                        </li>
+                        <li class="tab">
+                            <a href="">
+                                <span class="menu-text">IT技术</span>
+                            </a>
+                        </li>
+                        <li class="tab">
+                            <a href="">
+                                <span class="menu-text">关注</span>
+                            </a>
+                        </li>
+                        <li class="tab">
+                            <a class="notification-btn" href="">
+                                <span class="menu-text">消息</span>
+                            </a>
+                        </li>
+                        <li class="search">
+                            <input type="text" name="q" id="q" value="" autocomplete="off" placeholder="搜索"
+                                class="search-input" />
+                            <a class="search-btn" href=""></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main">
+        <div class="maininfo">
+            <div class="top">
+                <a href="" class="avatar">
+                    <img src="./img/usericon.png" alt="">
+                </a>
+                <div class="title">
+                    <a href="" class="name">UserName</a>
+                </div>
+                <div class="infos">
+                    <ul>
+                        <li>
+                            <div class="meta-block">
+                                <a href="">
+                                    <p>0</p>
+                                    关注
+                                </a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="meta-block">
+                                <a href="">
+                                    <p>0</p>
+                                    粉丝
+                                </a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="meta-block">
+                                <a href="">
+                                    <p>0</p>
+                                    文章
+                                </a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="meta-block">
+                                <p>0</p>
+                                <div>字数</div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="meta-block">
+                                <p>0</p>
+                                <div>收获喜欢</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <ul class="menu">
+                <li class="active">
+                    <a href=""> 文章</a>
+                </li>
+                <li class="">
+                    <a href=""> 动态</a>
+                </li>
+                <li class="">
+                    <a href=""> 最新评论</a>
+                </li>
+                <li class="">
+                    <a href=""> 热门</a>
+                </li>
+            </ul>
+            <div class="list">
+                <ul class="note-list">
+                    <li>
+                        <div class="content  ">
+                            <a class="title" target="_blank" href="/p/e408237cadf6">sad</a>
+                            <p class="abstract">
+                                一想到要写这个网站，心里就难受
+                            </p>
+                            <div class="meta">
+                                <span class="time" data-shared-at="2022-01-17T13:42:27+08:00">2021/01/17 13:42</span>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- 侧边栏 -->
+        <div class="aside">
+            <div class="user-daily-banner">
+                <a href="" target="_blank"></a>
+            </div>
+
+            <ul class="list user-dynamic">
+                <li>
+                    <a href="">
+                        <i class="iconfont ic-collection"></i> <span>我关注的专题/文集/连载</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                        <i class="iconfont ic-like"></i> <span>我喜欢的文章</span>
+                    </a>
+                </li>
+            </ul>
+
+
+            <div>
+                <div>
+                    <!---->
+                    <div class="title">我创建的专题</div>
+                    <div class="new-collection-block">
+                        <a href="/collections/new" class="new-collection-btn">
+                            <span>创建一个新专题</span>
+                        </a>
+                    </div>
+                </div>
+                <!---->
+                <div>
+                    <div class="title">
+                        我的文集
+                    </div>
+                    <ul class="list">
+                        <li><a href="" target="_blank" class="name">日记本</a>
+                        </li>
+                        <li>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>

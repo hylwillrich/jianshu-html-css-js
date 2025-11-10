@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>注册</title>
+    <link rel="stylesheet" href="./css/register.css">
+</head>
+
+<body>
+    <div class="sign">
+        <div class="logo">
+            <a href="./index.html"><img src="./img/LOGO.png"
+                    alt="Logo" /></a>
+        </div>
+        <div class="main">
+            <h4 class="title">
+                <div class="normal-title">
+                    <a class="" href="./login.html">登录</a>
+                    <b>·</b>
+                    <a class="active" href="./register.html">注册</a>
+                </div>
+            </h4>
+
+            <div class="container">
+
+                <div class="nickname restyle">
+                    <input placeholder="你的昵称" type="text" value="" id="user_nickname" />
+                </div>
+
+                <div class="userphone restyle">
+                    <input placeholder="手机号" type="tel" id="user_number" />
+                </div>
+
+                <div class="phonecode restyle">
+                    <input type="text" name="sms_code" id="sms_code" placeholder="手机验证码" />
+                    <div class="sendcode" id="send_code">发送验证码</div>
+                </div>
+
+                <div class="password restyle">
+                    <input placeholder="设置密码" type="password" id="user_password" />
+                </div>
+
+                <input type="submit" name="commit" value="注册" class="sign-up-button" id="sign_up_btn"
+                    data-disable-with="注册" />
+
+                <p class="sign-up-msg">点击 “注册” 即表示您同意并愿意遵守简书<br> <a target="_blank"
+                        href="http://www.jianshu.com/p/c44d171298ce">用户协议</a> 和 <a target="_blank"
+                        href="http://www.jianshu.com/p/2ov8x3">隐私政策</a> 。
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>

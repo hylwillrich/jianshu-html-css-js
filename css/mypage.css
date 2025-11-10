@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main a {
+    cursor: pointer;
+    color: #333;
+    text-decoration: none;
+    background-color: transparent;
+}
+
+.main a:hover {
+    color: #2f2f2f;
+    text-decoration: none;
+}
+
+.main {
+    width: 960px;
+    margin: 0 auto;
+    margin-top: 88px;
+}
+
+.main .maininfo {
+    width: 66.66667%;
+    padding-right: 0;
+    float: left;
+    position: relative;
+    min-height: 1px;
+    padding-left: 15px;
+}
+
+.main .maininfo .top {
+    margin-bottom: 20px;
+}
+
+.main .maininfo .top .avatar {
+    float: left;
+    width: 80px;
+    height: 80px;
+    margin-left: -2px;
+    display: block;
+    cursor: pointer;
+    text-decoration: none;
+    color: #333;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.main .maininfo .top .title {
+    padding: 5px 0 0 100px;
+}
+
+.main .maininfo .top .title .name {
+    display: inline;
+    font-size: 21px;
+    font-weight: 700;
+    vertical-align: middle;
+}
+
+.main .maininfo .top .infos {
+    margin-top: 5px;
+    padding-left: 100px;
+    font-size: 14px;
+}
+
+.main .maininfo .top .infos ul {
+    font-size: 0;
+    padding-left: 0;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.main .maininfo .top .infos ul li {
+    display: inline-block;
+    line-height: 20px;
+}
+
+.main .maininfo .top .infos ul .meta-block {
+    font-size: 12px;
+    margin: 0 7px 6px 0;
+    padding: 0 7px 0 0;
+    border-right: 1px solid #f0f0f0;
+    color: #969696;
+}
+
+.main .maininfo .top .infos ul a {
+    color: #969696;
+}
+
+.main .maininfo .top .infos ul p {
+    margin-bottom: -3px;
+    font-size: 15px;
+    color: #333;
+}
+
+.main .maininfo .menu {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 0;
+    list-style: none;
+    width: 100%;
+    overflow: hidden;
+    padding-left: 0;
+}
+
+.main .maininfo .menu li {
+    position: relative;
+    display: inline-block;
+    padding: 8px 0;
+    margin-bottom: -1px;
+}
+
+.main .maininfo .menu li:hover {
+    border-bottom: 2px solid #646464;
+}
+
+.main .maininfo .menu li:hover a {
+    color: #646464;
+}
+
+.main .maininfo .menu .active {
+    border-bottom: 2px solid #646464;
+}
+
+.main .maininfo .menu li a {
+    padding: 13px 20px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #969696;
+    line-height: 25px;
+}
+
+.main .maininfo .menu .active a {
+    color: #646464;
+}
+
+.note-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.note-list li {
+    position: relative;
+    width: 100%;
+    margin: 0 0 15px;
+    padding: 15px 2px 20px 0;
+    border-bottom: 1px solid #f0f0f0;
+    word-wrap: break-word;
+    line-height: 20px;
+}
+
+.note-list .content .title {
+    margin: -7px 0 4px;
+    display: inherit;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.note-list .content .abstract {
+    margin: 0 0 8px;
+    font-size: 13px;
+    line-height: 24px;
+    color: #999;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.note-list .meta {
+    padding-right: 0 !important;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+}
+
+.note-list .meta span {
+    margin-right: 10px;
+    color: #b4b4b4;
+}
+
+.aside {
+    padding: 0;
+    float: left;
+    margin-left: 4.16667%;
+    width: 29.16667%;
+    position: relative;
+    min-height: 1px;
+}
+
+.aside .user-daily-banner {
+    width: 280px;
+    height: 48px;
+    background-image: url(../img/canjiarigeng.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 50%;
+    position: relative;
+    margin-bottom: 16px;
+}
+
+.aside a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    color: #3194d0;
+}
+
+.aside a:hover {
+    color: #3194d0;
+}
+
+.aside .list {
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    list-style: none;
+    border-bottom: 1px solid #f0f0f0;
+    clear: both;
+}
+
+.aside .user-dynamic {
+    padding-bottom: 6px;
+}
+
+.aside .list li {
+    margin-bottom: 10px;
+    line-height: 20px;
+}
+
+.aside .list li a {
+    display: inline-block;
+    font-size: 14px;
+    color: #333;
+    line-height: 30px;
+}
+
+.aside .title {
+    float: left;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #969696;
+}
+
+.aside .new-collection-block {
+    position: relative;
+    margin-bottom: 16px;
+    padding: 0 0 16px;
+    text-align: left;
+    font-size: 0;
+    border-bottom: 1px solid #f0f0f0;
+    clear: both;
+    word-break: break-word !important;
+}
+
+.aside .new-collection-block a {
+    margin-right: 5px;
+}
+
+.aside .new-collection-btn {
+    font-size: 13px;
+    color: #42c02e;
+}

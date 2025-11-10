@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    cursor: pointer;
+    color: #333;
+    text-decoration: none;
+    background-color: transparent;
+}
+
+.navbar a:hover {
+    background-color: #f5f5f5;
+}
+
+.navbar {
+    background-color: #fff;
+    border-color: #f0f0f0;
+    top: 0;
+    border-width: 0 0 1px;
+    position: fixed;
+    right: 0;
+    left: 0;
+    z-index: 1030;
+    min-height: 50px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-bottom: 1px solid #F0F0F0;
+    height: 56px;
+}
+
+.navbar .width-limit {
+    min-width: 768px;
+    max-width: 1440px;
+    margin: 0 auto;
+    height: 58px;
+}
+
+.navbar .width-limit .logo {
+    float: left;
+    width: 100px;
+    height: 56px;
+    padding: 0;
+    background-image: url(../img/LOGO.png);
+    background-size: 100%;
+}
+
+
+.navbar .width-limit .write-btn {
+    width: 100px;
+    height: 40px;
+    line-height: 24px;
+    margin: 8px 12px 0;
+    border-radius: 20px;
+    font-size: 15px;
+    color: #fff;
+    background-color: #ea6f5a;
+    font-weight: 400;
+    text-align: center;
+    vertical-align: middle;
+    touch-action: manipulation;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    float: right;
+}
+
+.navbar .user {
+    display: none;
+    float: right;
+    height: 100%;
+}
+
+.navbar .login {
+    display: block;
+    float: right;
+    width: 100px;
+    height: 38px;
+    line-height: 24px;
+    margin: 9px 5px 0 15px;
+    border: 1px solid rgba(236, 97, 73, .7);
+    border-radius: 20px;
+    font-size: 15px;
+    color: #ea6f5a;
+    background-color: transparent;
+    font-weight: 400;
+    text-align: center;
+    -ms-touch-action: manipulation;
+    touch-action: manipulation;
+    cursor: pointer;
+    background-image: none;
+    white-space: nowrap;
+    padding: 6px 12px;
+}
+
+.navbar .login a {
+    color: #ea6f5a;
+    padding: 10px 0;
+    padding-left: 2px;
+}
+
+.navbar .login a:hover {
+    background-color: transparent;
+}
+
+.navbar .login:hover {
+    color: #ec6149;
+    border-color: #ec6149;
+    background-color: rgba(236, 97, 73, .05);
+}
+
+.navbar .user:hover {
+    background-color: #f5f5f5;
+}
+
+.navbar .user:hover .dropdown-menu {
+    display: block;
+}
+
+.navbar .user .dropdown .avatar {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    margin: 8px 24px 8px 16px;
+    display: block;
+    cursor: pointer;
+    background-image: url(../img/usericon.png);
+    background-size: 100%;
+}
+
+.navbar .user .dropdown .avatar::before {
+    content: "";
+    position: absolute;
+    top: 18px;
+    right: -14px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #999;
+}
+
+.navbar .user .dropdown-menu {
+    left: auto;
+    border-radius: 0 0 4px 4px;
+    margin-top: 0;
+    border-color: transparent;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, .1));
+    -webkit-filter: drop-shadow(0 2px 8px rgba(0, 0, 0, .1));
+    position: absolute;
+    top: 100%;
+    z-index: 1000;
+    display: none;
+    float: left;
+    min-width: 160px;
+    padding: 5px 0;
+    margin: 2px 0 0;
+    list-style: none;
+    font-size: 14px;
+    text-align: left;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, .15);
+}
+
+.navbar .user .dropdown-menu li {
+    line-height: 20px;
+
+}
+
+
+
+.navbar .user .dropdown-menu a {
+    padding: 10px 20px;
+    line-height: 30px;
+    font-size: 14px;
+}
+
+.navbar .user .dropdown-menu>li>a {
+    display: block;
+    clear: both;
+    font-weight: 400;
+    color: #333;
+    white-space: nowrap;
+}
+
+.navbar .container {
+    width: 960px;
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.navbar .container .collapse {
+    border-color: #e7e7e7;
+    margin-right: 0;
+    margin-left: -15px;
+    display: block !important;
+    height: auto !important;
+    padding-bottom: 0;
+    overflow: visible !important;
+    width: auto;
+    border-top: 0;
+    box-shadow: none;
+}
+
+.navbar .container .collapse .navbar-nav {
+    float: left;
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    height: 58px;
+    font-size: 17px;
+}
+
+.navbar .container .collapse .navbar-nav li {
+    margin-right: 10px;
+    float: left;
+    position: relative;
+    display: block;
+    line-height: 20px;
+    height: 56px;
+}
+
+.navbar .container .collapse .navbar-nav .tab a {
+    line-height: 52px;
+    padding: 15px;
+    color: #333;
+}
+
+.navbar .container .collapse .navbar-nav .search {
+    padding-left: 15px;
+    line-height: 52px;
+}
+
+.navbar .container .collapse .navbar-nav .search .search-input {
+    padding: 0 40px 0 20px;
+    height: 38px;
+    font-size: 14px;
+    border: 1px solid #eee;
+    border-radius: 40px;
+    background: #eee;
+    transition: all 0.5s;
+    width: 230px;
+}
+
+.navbar .container .collapse .navbar-nav .search .search-input:focus {
+    width: 320px;
+    outline: none;
+}
+
+.navbar .container .collapse .navbar-nav .search .search-input:focus+.search-btn {
+    background-color: #969696;
+    border-radius: 50%;
+    color: #fff !important;
+    background-image: url(../img/search_white.png);
+}
+
+.navbar .container .collapse .navbar-nav .search .search-btn {
+    position: absolute;
+    top: 12px;
+    right: 5px;
+    width: 30px;
+    height: 30px !important;
+    line-height: normal !important;
+    padding: 0 !important;
+    color: #969696 !important;
+    text-align: center;
+    background-image: url(../img/search_grey.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+.navbar .container .collapse .navbar-nav .search .search-btn:hover {
+    background-color: transparent;
+}

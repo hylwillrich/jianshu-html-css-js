@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>主页</title>
+    <link rel="stylesheet" href="./css/nav.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="width-limit">
+            <!-- 左上方 Logo -->
+            <a class="logo" href="./index.html"></a>
+
+            <!-- 右上角 -->
+            <!-- 登录显示写文章 -->
+            <a class="write-btn" href="">
+                写文章
+            </a>
+            <!-- 如果用户登录，显示下拉菜单 -->
+            <div class="user">
+                <div class="dropdown">
+                    <a class="avatar" href=""></a>
+                </div>
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="">
+                            <span>我的主页</span>
+                        </a>
+                    </li>
+                    <li>
+                        <!-- TODO bookmarks_path -->
+                        <a href="">
+                            <span>收藏的文章</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>喜欢的文章</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>已购内容</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>我的钱包</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./baseinfo.html">
+                            <span>设置</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <span>帮助与反馈</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a rel="nofollow" data-method="delete" href="/sign_out">
+                            <span>退出</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <!-- 如果用户还未登陆，显示登录/注册框 -->
+            <div class="login"><a href="./login.html">登录/注册</a></div>
+            <div class="container">
+
+                <div class="collapse" id="menu">
+                    <ul class="navbar-nav">
+                        <li class="tab">
+                            <a href="">
+                                <span class="menu-text">发现</span>
+                            </a>
+                        </li>
+                        <li class="tab">
+                            <a href="">
+                                <span class="menu-text">IT技术</span>
+                            </a>
+                        </li>
+                        <li class="tab">
+                            <a href="">
+                                <span class="menu-text">关注</span>
+                            </a>
+                        </li>
+                        <li class="tab">
+                            <a class="notification-btn" href="">
+                                <span class="menu-text">消息</span>
+                            </a>
+                        </li>
+                        <li class="search">
+                            <input type="text" name="q" id="q" value="" autocomplete="off" placeholder="搜索"
+                                class="search-input" />
+                            <a class="search-btn" href=""></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container">
+        <div class="row">
+            <div class="main">
+
+                <div class="split-line"></div>
+                <div id="list-container">
+                    <!-- 文章列表模块 -->
+                    <ul class="note-list">
+
+
+                        <li id="note-96498399" data-note-id="96498399" class="">
+                            <div class="content">
+                                <a class="title" target="_blank" href="">单身好还是结婚好，答案其实很明显</a>
+                                <p class="abstract">
+                                    大多数单身的人，对爱情都会有着一些憧憬。 会希望自己也能品尝到一份甜甜的爱，也会希望能有那么一个人，可以和自己一起面对一切。 一个人的时候，很多...
+                                </p>
+
+                            </div>
+                        </li>
+
+
+
+                        <li id="note-95003061" data-note-id="95003061" class="">
+                            <div class="content">
+                                <a class="title" target="_blank" href="">我想我真的抑郁了…</a>
+                                <p class="abstract">
+                                    看过很多关于抑郁的文章和事件，听说大部分人都会抑郁，只是抑郁程度较轻而已，现在我不得不承认，自己也抑郁了…… 我知道自己每次来例假之前都会情绪不...
+                                </p>
+
+                            </div>
+                        </li>
+
+
+                        <li id="note-93955792" data-note-id="93955792" class="have-img">
+                            <a class="wrap-img" href="" target="_blank">
+                                <img data-echo="https://upload-images.jianshu.io/upload_images/19902130-0c819e997a1820e2.png?imageMogr2/auto-orient/strip|imageView2/1/w/360/h/240"
+                                    class="img-blur" src="./img/11.png" alt="120" />
+                            </a>
+                            <div class="content">
+                                <a class="title" target="_blank" href="">《皮囊》—千人千面，万人万心，灵魂与灵魂的对话</a>
+                                <p class="abstract">
+                                    “肉体是拿来用的，不是拿来伺候的。” 大家好，今天和大家分享的是蔡崇达的散文集《皮囊》。 虽然是散文集，但因为作者写的都是自己经历的人和事，所以...
+                                </p>
+
+                            </div>
+                        </li>
+
+
+
+                        <li id="note-95063115" data-note-id="95063115" class="have-img">
+                            <a class="wrap-img" href="" target="_blank">
+                                <img data-echo="https://upload-images.jianshu.io/upload_images/23507124-1c8db239608f73fd.jpg?imageMogr2/auto-orient/strip|imageView2/1/w/360/h/240"
+                                    class="img-blur" src="./img/22.jpg" alt="120" />
+                            </a>
+                            <div class="content">
+                                <a class="title" target="_blank" href="">写书信</a>
+                                <p class="abstract">
+                                    写书信 书信，有文化意味的交际工具。新时代节奏加快，通讯发达，而人情味越来越少。写书信，可使平淡无奇的人际交往增添一些色彩。书信的写作非常自由，...
+                                </p>
+
+                            </div>
+                        </li>
+
+
+
+                        <li id="note-95036362" data-note-id="95036362" class="">
+                            <div class="content">
+                                <a class="title" target="_blank" href="">我一直在想，结婚是了为了什么</a>
+                                <p class="abstract">
+                                    01 早上的时候，我和老公再次因为家庭的琐事大吵，情急时他伸出胳膊肘狠狠的怼了我一下。 那一刻我泪流满眼。 那一刻，我的心都乱了，那一刻我都在想...
+                                </p>
+
+                            </div>
+                        </li>
+
+
+
+                        <li id="note-96337831" data-note-id="96337831" class="">
+                            <div class="content">
+                                <a class="title" target="_blank" href="">闪婚有多不靠谱</a>
+                                <p class="abstract">
+                                    慧慧以前谈了个男朋友，两人在一起已经有五年时间，可后来不知什么原因，两人居然分手了! 和男朋友分手后，慧慧心情很不好，便通过婚恋网站结识了另外一...
+                                </p>
+
+                            </div>
+                        </li>
+
+
+
+                        <li id="note-94938044" data-note-id="94938044" class="">
+                            <div class="content">
+                                <a class="title" target="_blank" href="">你若闭嘴，就是晴天。</a>
+                                <p class="abstract">
+                                    你若闭嘴，就是晴天。 没结婚的时候，总希望自己的男朋友多和自己聊聊天，说说话。 然后结婚以后，把男朋友转正，变成老公以后，就总是希望他闭嘴，不想...
+                                </p>
+
+                            </div>
+                        </li>
+
+
+                    </ul>
+                    <!-- 文章列表模块 -->
+                </div>
+                <a data-page="3" href="" class="load-more">阅读更多</a>
+            </div>
+            <div class="aside">
+                <div class="board">
+                    <a target="_blank" href=""><img src="./img/rigeng.png" alt="Banner s daily" /></a>
+                    <a target="_blank" href=""><img src="./img/huiyuan.png" alt="Banner s club" /></a>
+                    <a utm_medium="index-banner-s" target="_blank" href=""><img src="./img/banquan.png"
+                            alt="Banner s 7" /></a>
+                    <a utm_medium="index-banner-s" target="_blank" href=""><img src="./img/lianzai.png"
+                            alt="Banner s 5" /></a>
+                </div>
+
+                <!-- 首页右侧 App 下载提示 -->
+                <a id="index-aside-download-qrbox" class="col-xs-8 download" data-toggle="popover" data-placement="top"
+                    data-html="true" data-trigger="hover"
+                    data-content="&lt;img src=&quot;https://cdn2.jianshu.io/assets/web/download-index-side-qrcode-bef8a3919bdba9e8d965956b37291e98.png&quot; alt=&quot;Download index side qrcode&quot; /&gt;"
+                    href="/apps?utm_medium=desktop&amp;utm_source=index-aside-click">
+                    <img class="qrcode" src="./img/jianshuCode.png" alt="Download index side qrcode" />
+                    <div class="info">
+                        <div class="title">下载简书手机App<i class="iconfont ic-link"></i></div>
+                        <div class="description">随时随地发现和创作内容</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+    <footer class="container">
+        <div class="row">
+            <div class="col-xs-17 main">
+
+                <a target="_blank" href="">关于简书</a><em> · </em><a target="_blank" href="">联系我们</a><em> · </em><a
+                    target="_blank" href="">加入我们</a><em> · </em>
+                <a target="_blank" href="">简书出版</a><em> · </em><a target="_blank" href="">品牌与徽标</a><em> · </em><a
+                    target="_blank" href="">帮助中心</a><em> · </em>
+                <a target="_blank" href="">合作伙伴</a><em> · </em>
+                <a target="_blank" href="">涂檬-原创插画社区</a>
+                <div class="icp">
+                    ©2012-2021 上海佰集信息科技有限公司 / 简书 /
+                    <a target="_blank" href="">沪ICP备11018329号-5 / </a>
+                    <a target="_blank" href="">
+                        <img src="./img/smrz-557fa318122c99a66523209bf9753a27.png" alt="Smrz" />
+                    </a> <a target="_blank" href="">沪公网安备31010402002252号
+                        / </a>
+                    <a target="_blank" href="">
+                        <img src="./img/wxb-e6e244a25f15a58bc91ceb4ea6d0e70a.png" alt="Wxb" />
+                    </a>
+                    <a target="_blank" href="">
+                        <img src="./img/weifa-57fe174be588966e9ae70967539666e3.jpg" alt="Weifa" />
+                    </a> 简书网举报邮箱：help@jianshu.com
+                    <br> 举报电话：18510346566 /
+                    <a target="_blank" href="">
+                        <img src="./img/fanzha-10518f0f6b33635180b190975ae68ca6.jpg" alt="Fanzha" />
+                    </a> 亲爱的市民朋友，上海警方反诈劝阻电话“962110”系专门针对避免您财产被骗受损而设，请您一旦收到来电，立即接听 /
+                    <a target="_blank" href="">
+                        <img src="./img/zggsrz-5695587dccf490ca3e651f4228f7479e.png" alt="Zggsrz" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+</body>
+
+</html>

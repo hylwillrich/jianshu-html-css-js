@@ -1,0 +1,277 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.xieBig {
+  width: 100%;
+  height: 100%;
+  max-width: 100vw;
+  max-height: 100vh;
+  overflow: hidden;
+  margin-right: 0;
+  margin-left: 0;
+  zoom: 1;
+  display: block;
+  position: relative;
+}
+
+.xieLeft {
+  position: relative;
+  height: 100%;
+  overflow-y: auto;
+  background-color: #404040;
+  color: #f2f2f2;
+  z-index: 100;
+  box-sizing: border-box;
+  width: 16.66666667%;
+  display: block;
+  -webkit-box-flex: 0;
+  padding-right: 0;
+  padding-left: 0;
+  min-height: 1px;
+  flex: 0 0 auto;
+  float: left;
+}
+
+.xieLeft .huishouye {
+  padding: 30px 18px 5px;
+  text-align: center;
+}
+
+.xieLeft .huishouye a {
+  display: block;
+  font-size: 15px;
+  padding: 9px 0;
+  color: #ec7259;
+  border: 1px solid rgba(236, 114, 89, .8);
+  border-radius: 20px;
+  transition: all .2s ease-in;
+  text-decoration: none;
+  background-color: transparent;
+  outline: none;
+  cursor: pointer;
+}
+
+.xieLeft .wenji {
+  padding: 0 15px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.xieLeft .wenji .createwenji {
+  cursor: pointer;
+  color: #f2f2f2;
+  transition: color .2s cubic-bezier(.645, .045, .355, 1);
+}
+
+.xieLeft .wenji .createwenji:hover {
+  color: #fff;
+}
+
+.xieLeft .wenji .createwenji span {
+  margin-left: 4px;
+}
+
+.xieLeft .wenji .wenjiinfo {
+  overflow: hidden;
+}
+
+.xieLeft .wenji .wenjiinfo form {
+  height: 85px;
+  opacity: 1;
+  margin-top: 10px;
+  transition: all .2s ease-out;
+  overflow: hidden;
+  margin: 10px 0 0;
+}
+
+.xieLeft .wenji .wenjiinfo .wenjiname {
+  width: 100%;
+  height: 35px;
+  color: #ccc;
+  background-color: #595959;
+  border: 1px solid #333;
+  padding: 4px 6px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.xieLeft .wenji .wenjiinfo .submit {
+  color: #42c02e;
+  margin-left: 4px;
+  background-color: #404040;
+  position: relative;
+  display: inline-block;
+  text-align: center;
+  height: 30px;
+  line-height: 20px;
+  padding: 4px 12px;
+  border: 1px solid transparent;
+  border-radius: 15px;
+  border-color: #42c02e;
+  font-size: 14px;
+  font-weight: 500;
+  user-select: none;
+  transition: all .2s cubic-bezier(.645, .045, .355, 1);
+  text-transform: none;
+  overflow: visible;
+  touch-action: manipulation;
+  cursor: pointer;
+  background-image: none;
+  white-space: nowrap;
+}
+
+.xieLeft .wenji .wenjiinfo .cancel {
+  margin-left: 8px;
+  background-color: #404040;
+  border-color: transparent;
+  color: #999;
+  position: relative;
+  display: inline-block;
+  text-align: center;
+  height: 30px;
+  line-height: 20px;
+  padding: 4px 12px;
+  border: 1px solid transparent;
+  border-radius: 15px;
+  font-size: 14px;
+  font-weight: 500;
+  user-select: none;
+  transition: all .2s cubic-bezier(.645, .045, .355, 1);
+  text-transform: none;
+  overflow: visible;
+  touch-action: manipulation;
+  cursor: pointer;
+  background-image: none;
+  white-space: nowrap;
+}
+
+.xieLeft .ul {
+  position: relative;
+  z-index: 0;
+  background-color: #8c8c8c;
+  margin-bottom: 0;
+  padding-left: 0;
+  margin-top: 0;
+  display: block;
+}
+
+.xieLeft .ul .riji {
+  background-color: #666;
+  border-left: 3px solid #ec7259;
+  padding-left: 12px;
+  position: relative;
+  line-height: 40px;
+  list-style: none;
+  font-size: 15px;
+  color: #f2f2f2;
+  user-select: none;
+  padding: 0 15px;
+  cursor: pointer;
+}
+
+.xieLeft .ul span {
+  display: block;
+  margin-right: 20px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.xieLeft .ul .suibi {
+  position: relative;
+  line-height: 40px;
+  list-style: none;
+  font-size: 15px;
+  color: #f2f2f2;
+  background-color: #404040;
+  padding: 0 15px;
+  cursor: pointer;
+  user-select: none;
+}
+.xieLeft .zhanwei{
+  height: 50px;
+  position: relative;
+    width: 100%;
+}
+.xieLeft .zhanwei .zhanwei1{
+  width: 320px;
+  position: fixed;
+    bottom: 50px;
+    left: 0;
+    background-color: #404040;
+}
+
+.xieLeft .zhanwei .zhanwei1 .banner{
+  height: 50px;
+  width: 310px;
+  margin: 0 auto;
+  background-image: url(../img/canjiarigeng.png);
+  background-repeat: no-repeat;
+    background-position: 50%;
+    background-size: contain;
+    position: relative;
+    max-width: 100%;
+    cursor: pointer;
+}
+.xieLeft .zhanwei .zhanwei1 .banner img{
+  width: 11px;
+    height: 11px;
+    position: absolute;
+    right: 2.5%;
+    top: 14%;
+    background-image: url(../img/canjiarigeng.png);
+    background-repeat: no-repeat;
+    background-position: 50%;
+    background-size: contain;
+}
+.xieLeft .zhanwei .zhanwei2{
+  width: 100%;
+    height: 100%;
+}
+.xieLeft .Lfoot{
+  position: fixed;
+    bottom: 0;
+    height: 50px;
+    line-height: 50px;
+    font-size: 15px;
+    padding-left: 15px;
+    user-select: none;
+    z-index: 150;
+    background-color: #404040;  
+    box-sizing: border-box;
+    width: 16.66666667%;
+    display: block;
+    flex: 0 0 auto;
+    float: left;
+    -webkit-box-flex: 0;
+    padding-right: 0;
+    min-height: 1px;
+}
+.xieLeft .Lfoot .trigger{
+  display: inline-block;
+    color: #999;
+    cursor: pointer;
+    transition: color .2s cubic-bezier(.645,.045,.355,1);
+}
+.xieLeft .Lfoot .trigger span{
+  margin-left: 4px;
+}
+.xieLeft .Lfoot .question{
+  float: right;
+    margin-right: 15px;
+    color: #999;
+    cursor: pointer;
+}
